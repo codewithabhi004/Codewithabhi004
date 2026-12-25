@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03050f,50:b026ff,100:00f0ff&height=200&section=header&text=ABHISHEK%20UPADHAYAY&fontColor=00f0ff&fontSize=38&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20BCA%20STUDENT%20%7C%20AI%20ARCHITECT&descColor=ffffff&descAlignY=60&descSize=15&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03050f,50:b026ff,100:00f0ff&height=200&section=header&text=ABHISHEK%20UPADHAYAY&fontColor=00f0ff&fontSize=38&fontAlignY=38&desc=BCA%20STUDENT%20%7C%20FULL-STACK%20%7C%20AI%2FML%20%7C%20DSA&descColor=ffffff&descAlignY=60&descSize=17&animation=twinkling" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=780&lines=%E2%9A%A1+Full-Stack+Web+%26+App+Developer;%F0%9F%8E%93+BCA+Student+%7C+DSA+%26+Problem+Solver;%F0%9F%A4%96+AI+%26+Chatbot+Integration+Enthusiast;%F0%9F%9A%80+Building+Next-Gen+Digital+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00F0FF&center=true&vCenter=true&width=900&lines=%F0%9F%90%8D+Python+%26+Node.js+Backend+Development;%F0%9F%A7%A0+Exploring+AI%2FML+%26+Deep+Learning;%F0%9F%A7%A9+Practicing+Data+Structures+%26+Algorithms;%F0%9F%8E%93+BCA+Student+Building+Real+Projects" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -25,49 +25,60 @@
 
 <img align="right" alt="Cyber Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-I am a **Computer Applications (BCA) student** and **Full-Stack Developer** passionate about engineering high-performance web applications, intelligent AI tools, and futuristic user interfaces.
+I’m **Abhishek**, a **BCA student** who enjoys learning by building. I’m growing my skills across full-stack development and exploring how AI can solve practical problems.
 
-- 🎓 **Education:** Bachelor of Computer Applications (BCA)
-- 💻 **Core Stack:** React, Next.js, TypeScript, Node.js, Express, MongoDB & MySQL
-- 🤖 **AI Focus:** Generative AI APIs, AI Chatbots & Intelligent Web Integration
-- 🧠 **Sharpening:** Data Structures & Algorithms (C / JS) & System Architecture
-- 💼 **Status:** Open to internships, freelance projects & collaborations
+- 🎓 **Currently studying:** Bachelor of Computer Applications (BCA)
+- 🐍 **Backend:** Learning Python and Node.js, REST APIs, Express, and working with databases
+- 🧠 **Exploring:** AI/ML, deep learning fundamentals, and chatbot integrations
+- 🧩 **Practicing:** Data Structures & Algorithms with C, JavaScript, and Python
+- 🌐 **Building with:** React, Next.js, JavaScript, TypeScript, MongoDB, and MySQL
+- 🤝 **Open to:** Learning opportunities, internships, and collaborative projects
 
 <br clear="right"/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 🛠️ Cyber Tech Arsenal
+### 🛠️ Technologies & Learning
 
 <table align="center">
   <tr>
-    <td align="center" width="320"><b>💻 PROGRAMMING LANGUAGES</b></td>
-    <td align="center" width="320"><b>🌐 FRONTEND ENGINEERING</b></td>
+    <td align="center" width="320"><b>💻 LANGUAGES</b></td>
+    <td align="center" width="320"><b>🌐 FRONTEND</b></td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=c,python,js,ts&theme=dark" alt="Languages" />
+      <img src="https://skillicons.dev/icons?i=c,python,js,ts&theme=dark" alt="C, Python, JavaScript, TypeScript" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="Frontend" />
+      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, React, Next.js, Tailwind CSS" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>⚙️ BACKEND & DATABASES</b></td>
-    <td align="center"><b>🔧 DEVOPS & TOOLS</b></td>
+    <td align="center"><b>🤖 AI / ML & DEEP LEARNING</b></td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,mysql&theme=dark" alt="Node.js, Express, Python, FastAPI, MongoDB, MySQL" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman,npm&theme=dark" alt="Tools" />
+      <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch&theme=dark" alt="Python, TensorFlow, PyTorch" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧩 COMPUTER SCIENCE</b></td>
+    <td align="center"><b>🔧 TOOLS & PLATFORMS</b></td>
+  </tr>
+  <tr>
+    <td align="center">Data Structures • Algorithms • OOP • Problem Solving</td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify,postman&theme=dark" alt="Git, GitHub, VS Code, Vercel, Netlify, Postman" />
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <b>Cloud & Platforms:</b> Render • GitHub Desktop • Progressive Web Apps (PWA)
+  <b>Currently exploring:</b> Python backend development • Node.js APIs • Machine Learning • Deep Learning • DSA
 </p>
 
 ---
@@ -95,7 +106,7 @@ I am a **Computer Applications (BCA) student** and **Full-Stack Developer** pass
       <h4>📄 PDF Drive Studio</h4>
       <p>Mobile-first PDF workspace engineered for PDF editing, creation, and seamless Google Drive cloud sync.</p>
       <p>
-        <a href="https://codewithabhi004.github.io/pdf-drive-studio/">🌐 Live Demo</a> • 
+        <a href="https://codewithabhi004.github.io/pdf-drive-studio/">🌐 Live Demo</a> •
         <a href="https://github.com/codewithabhi004/pdf-drive-studio">📂 Source Code</a>
       </p>
     </td>
@@ -112,7 +123,7 @@ I am a **Computer Applications (BCA) student** and **Full-Stack Developer** pass
       <h4>🌐 Personal Developer Portfolio</h4>
       <p>Interactive portfolio showcasing my BCA journey, full-stack web applications, and technical skills.</p>
       <p>
-        <a href="https://codewithabhi004.github.io/">🌐 Live Portfolio</a> • 
+        <a href="https://codewithabhi004.github.io/">🌐 Live Portfolio</a> •
         <a href="https://github.com/codewithabhi004/codewithabhi004.github.io">📂 Source Code</a>
       </p>
     </td>
